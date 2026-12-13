@@ -1,79 +1,51 @@
-# MboaChop Web — Lab 2
 
-## Introduction
+# Lab 2 — TypeScript for the Browser
 
-In this second lab, I continued working on my MboaChop Web project from Lab 1.
+## 1. Work Done
 
-The main objective was to understand how TypeScript can help make a web application more reliable by using types, interfaces and data validation.
+In this lab, I continued working on the MboaChop project by using TypeScript to organise application data and make the code more reliable.
 
-## What I Worked On
+The main focus was on types, interfaces, data validation and handling information.
 
-I added a typed data model for the application. This includes information about products, the catalogue and customer orders.
+## 2. Main Activities
 
-I also worked on:
+During this practical work, I focused on:
 
-- Creating TypeScript types and interfaces.
-- Checking data using Zod schemas.
-- Handling data that may be missing or invalid.
-- Creating a generic function called `fetchJson<T>` to retrieve JSON data.
-- Managing order statuses using TypeScript union types.
-- Implementing basket operations and limits.
-- Calculating basket totals using whole FCFA amounts.
+- Creating types and interfaces for application data.
+- Defining the structure of products and orders.
+- Using optional and nullable properties.
+- Handling values whose types are not known in advance.
+- Using type guards to check data before working with it.
+- Applying Zod schemas to validate information.
+- Creating and understanding the generic `fetchJson<T>` function.
+- Managing order statuses.
+- Implementing basket operations.
+- Calculating basket totals using FCFA.
 
-I used Vitest to test the different functions and check that the application behaves correctly.
+## 3. What I Understood
 
-## Technologies Used
+I learned that TypeScript helps identify possible errors before running an application.
 
-- TypeScript
-- JavaScript
-- Node.js
-- npm
-- Vite
-- Vitest
-- Zod
+Interfaces and types make it easier to describe the information used by different parts of a project.
 
-## Project Structure
+I also understood the importance of validating external data because information received from a file or server cannot always be trusted.
 
-- `public/data/`: Contains the menu, products, orders and vendors data.
-- `src/model/`: Contains the catalogue, order types, validation schemas and status definitions.
-- `src/basket/`: Contains basket operations and total calculations.
-- `src/lib/`: Contains utility functions, data loading and JSON fetching.
-- `src/lab/`: Contains the experiments and recap for this unit.
-- `src/checkpoints/unit1/`: Contains the tests from Lab 1.
-- `src/checkpoints/unit2/`: Contains the tests for Lab 2.
-- `scripts/`: Contains the server-rendering and seed-checking scripts.
-- `steps/`: Contains the different versions of files used during the lab.
-- `exercises/`: Contains the practical exercise solutions.
-- `pitfalls/`: Contains examples of common mistakes.
+Working with generic functions helped me understand how one function can work with different data types without losing type information.
 
-## How to Run the Project
+The basket exercises also helped me understand how to manage products, quantities and total prices.
 
-To install the dependencies:
+## 4. Difficulties and Observations
 
-    npm ci
+One of the important concepts in this lab was understanding the difference between TypeScript types and runtime validation.
 
-To run the tests:
+I understood that TypeScript checks types during development, while Zod can validate actual data when the application is running.
 
-    npm test
+This distinction is important when working with information coming from external sources.
 
-To check the TypeScript code:
+## 5. Conclusion
 
-    npm run typecheck
+This lab improved my understanding of TypeScript and its role in browser applications.
 
-To validate the project data:
+I learned how to organise data, validate information and handle basket calculations more safely.
 
-    npm run seed
-
-To start the development server:
-
-    npm run dev
-
-To build the project:
-
-    npm run build
-
-## Conclusion
-
-In this lab, I learned how to use TypeScript to organise and protect application data. I also learned how to validate information before using it and how to manage a shopping basket with proper types and calculations.
-
-This lab helped me understand why TypeScript is useful when developing larger web applications.
+These concepts will be useful when building larger applications with several features.
