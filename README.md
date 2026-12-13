@@ -1,31 +1,89 @@
-# Lab 2 TypeScript for the Browser — MboaChop Web
 
-This is the complete final project state supplied with the IUC RIA practical materials for this lab. It includes the application source and checkpoint tests. Intermediate step snapshots, lecturer exercise overlays and deliberate broken examples are not included in this ready-to-run copy.
+# Lab 2 — TypeScript for the Browser
 
-## Run on Windows (VS Code CMD terminal)
+## 1. Introduction
 
-1. Open this folder in VS Code.
-2. Run `npm ci` once to install the exact versions from `package-lock.json`.
-3. Run `npm test` to run the lab checkpoint tests.
-4. Run `npm run typecheck` to check TypeScript.
-5. Run `npm run build` to create the production build.
-6. Run `npm run dev` to start the local development server; open the URL printed in the terminal.
+In this lab, I continued working on the MboaChop Web application, focusing on TypeScript and data management.
 
-## GitHub
+I used TypeScript to define application models, validate data, manage asynchronous operations, and implement basket calculations. I also worked with runtime validation to ensure that the application handles data correctly.
 
-After testing, create an empty GitHub repository, then run these commands in this folder (replace the URL with your own repository URL):
+## 2. Objectives
 
-```cmd
-git init
-git add .
-git commit -m "Complete Lab 2 TypeScript for the Browser"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+The main objectives of this lab were to:
+
+- Define TypeScript types and interfaces for application data.
+- Understand optional and nullable properties.
+- Use unknown types and type guards.
+- Validate JSON data using Zod.
+- Implement a generic `fetchJson<T>` function.
+- Handle asynchronous requests and errors.
+- Create and manage order status types.
+- Implement basket operations.
+- Calculate basket totals and delivery fees.
+- Work with integer FCFA values.
+- Test the application using Vitest.
+- Improve type safety and data reliability.
+
+## 3. Technologies and Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- Node.js
+- npm
+- Vite
+- Zod
+- Vitest
+
+## 4. Project Structure
+
+- `public/data/`: Contains application data in JSON format.
+- `src/model/`: Contains TypeScript models, interfaces, schemas, and type guards.
+- `src/basket/`: Contains basket operations and calculation functions.
+- `src/lib/`: Contains shared utilities and data-loading functions.
+- `src/lab/`: Contains practical experiments.
+- `src/checkpoints/`: Contains tests from the different units.
+- `scripts/`: Contains scripts for validating application data.
+
+## 5. Installation and Execution
+
+To install dependencies:
+
+```bash
+npm install
 ```
 
-Do not commit `node_modules/` or `dist/`; the supplied `.gitignore` excludes generated files.
+To run the tests:
 
-## Important
+```bash
+npm test
+```
 
-These folders are cumulative course milestones: Lab 2 continues Lab 1, and Lab 3 continues Lab 2. Keep each lab folder as a separate milestone/repository or commit the milestone before moving to the next one. The original student workbooks remain the authority for the required step-by-step learning tasks.
+To check TypeScript:
+
+```bash
+npm run typecheck
+```
+
+To validate the supplied data:
+
+```bash
+npm run seed
+```
+
+To start the development server:
+
+```bash
+npm run dev
+```
+
+To generate the production build:
+
+```bash
+npm run build
+```
+
+## 6. Conclusion
+
+This lab improved my understanding of TypeScript and its importance in browser application development. I learned how to define reliable data structures, validate external data, handle asynchronous operations, and perform accurate basket calculations.
