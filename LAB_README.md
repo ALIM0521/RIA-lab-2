@@ -1,37 +1,79 @@
-# MboaChop Web — Unit 2 project
+# MboaChop Web — Lab 2
 
-The project students build in RIA 305 Unit 2 (*TypeScript for the Browser*). It
-continues the Unit 1 project (the menu of Chez Maman Suzanne as MPA, SPA and SSR)
-and adds the typed model of MboaChop Web: catalogue and order types derived by
-hand from the binding specs, Zod schemas that check the seed at the boundary, a
-typed `fetchJson<T>`, the order status as an exhaustive union, and the basket
-with its limits and totals in whole FCFA, tested with Vitest (including
-property-style tests written by hand).
+## Introduction
 
-```sh
-npm ci             # once: installs what package-lock.json pins (zod included)
-npm test           # every checkpoint; npm test -- unit2/step07 runs one step
-npm run typecheck  # tsc --noEmit: Vitest does not type-check, tsc does
-npm run seed       # check public/data against the schemas
-npm run dev        # the Unit 1 page, unchanged, at http://localhost:5173/
-npm run build      # type-check, then production build in dist/
-```
+In this second lab, I continued working on my MboaChop Web project from Lab 1.
 
-| Folder | What it holds |
-|---|---|
-| `public/data/` | Unit 1's menu, and `products.json`, `orders.json`, `vendors.json` copied from the course seed |
-| `src/model/` | `catalogue.ts`, `orders.ts` (types from the specs), `guards.ts`, `schemas.ts` (Zod), `status.ts` |
-| `src/basket/` | `basket.ts` (operations and limits), `totals.ts` (FCFA totals, request body) |
-| `src/lib/` | Unit 1's modules, `money.ts` (now refuses non-whole amounts), `fetch-json.ts`, `load-shop.ts` |
-| `src/lab/` | Unit 1's event-loop experiments and Unit 2's `recap.ts` |
-| `src/checkpoints/unit1/` | Unit 1's checkpoints, moved here unchanged except for their import paths |
-| `src/checkpoints/unit2/` | one test file per Unit 2 step, and the helpers `data.ts`, `seed.ts`, `fake-fetch.ts`, `property.ts` |
-| `scripts/` | `ssr.ts` (Unit 1), `check-seed.ts` (`npm run seed`) |
-| `steps/` | `manifest.json` (which step adds which file; `00` is what Unit 1 left) and `00/`, the Unit 1 versions of the four files Unit 2 changes |
-| `exercises/exNN/` | lecturer copy: the solution of each "Try it" exercise and its acceptance test, as files to copy over the project |
-| `pitfalls/` | the wrong versions quoted in the pitfall boxes and the debugging corner |
+The main objective was to understand how TypeScript can help make a web application more reliable by using types, interfaces and data validation.
 
-Copied from Unit 1 (final state): everything except its `steps/`, `exercises/`
-and `pitfalls/`; its checkpoints moved from `src/checkpoints/` to
-`src/checkpoints/unit1/`. Changed: `package.json` and the lock file (zod, the
-`seed` script, version 0.2.0), `src/lib/money.ts` (`isFcfa`, `RangeError`).
+## What I Worked On
+
+I added a typed data model for the application. This includes information about products, the catalogue and customer orders.
+
+I also worked on:
+
+- Creating TypeScript types and interfaces.
+- Checking data using Zod schemas.
+- Handling data that may be missing or invalid.
+- Creating a generic function called `fetchJson<T>` to retrieve JSON data.
+- Managing order statuses using TypeScript union types.
+- Implementing basket operations and limits.
+- Calculating basket totals using whole FCFA amounts.
+
+I used Vitest to test the different functions and check that the application behaves correctly.
+
+## Technologies Used
+
+- TypeScript
+- JavaScript
+- Node.js
+- npm
+- Vite
+- Vitest
+- Zod
+
+## Project Structure
+
+- `public/data/`: Contains the menu, products, orders and vendors data.
+- `src/model/`: Contains the catalogue, order types, validation schemas and status definitions.
+- `src/basket/`: Contains basket operations and total calculations.
+- `src/lib/`: Contains utility functions, data loading and JSON fetching.
+- `src/lab/`: Contains the experiments and recap for this unit.
+- `src/checkpoints/unit1/`: Contains the tests from Lab 1.
+- `src/checkpoints/unit2/`: Contains the tests for Lab 2.
+- `scripts/`: Contains the server-rendering and seed-checking scripts.
+- `steps/`: Contains the different versions of files used during the lab.
+- `exercises/`: Contains the practical exercise solutions.
+- `pitfalls/`: Contains examples of common mistakes.
+
+## How to Run the Project
+
+To install the dependencies:
+
+    npm ci
+
+To run the tests:
+
+    npm test
+
+To check the TypeScript code:
+
+    npm run typecheck
+
+To validate the project data:
+
+    npm run seed
+
+To start the development server:
+
+    npm run dev
+
+To build the project:
+
+    npm run build
+
+## Conclusion
+
+In this lab, I learned how to use TypeScript to organise and protect application data. I also learned how to validate information before using it and how to manage a shopping basket with proper types and calculations.
+
+This lab helped me understand why TypeScript is useful when developing larger web applications.
